@@ -1,0 +1,3 @@
+# Good Docs Wiki
+
+A common thing among developers is that we like to create code but we don't like to document it. If it wasn't for Stack Overflow, I'm not sure how I would have figured out how to do half the things I've done with coding so far. A lot of documentation is either hard to read or incomplete. The goal Good Docs is to become a one stop shop for documentation for many popular software and languages. A user can save snippets of code from documentation they find so that they can always quickly find the solution to a common problem. Users can also document their own apps/software on their profile. With all this documentation easily readable, maybe it will inspire developers like myself to be more willing to document our work.
